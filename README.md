@@ -1,3 +1,5 @@
+# Quirin Ecker
+
 I’m a passionate software developer with a strong focus on web technologies.
 
 Currently, I’m studying at a University, building on the foundation I gained as a student at the [HTL Leonding](https://www.htl-leonding.at/).
@@ -6,4 +8,7 @@ Professionally, I work as a software developer. Before this, I honed my DevOps/I
 
 Beyond my work and studies, I currently love diving into the world of NixOS. When I’m not coding, you’ll often find me experimenting with new tech or refining my workflows.
 
+## External Links
 
+- [Webpage](https://quirinecker.github.io/)
+- [Crates](https://crates.io/users/quirinecker)
